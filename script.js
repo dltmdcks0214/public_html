@@ -25,34 +25,14 @@
 
 const projects = [
   {
-    title: "현대 한국어 담화 표지의 의미론적 기능 분석",
-    category: "course",
-    date: "2026-10-15",
-    description: "국어국문학 전공 '한국어의미론' 수업 과제로, 구어 담화에서 '근데', '있잖아', '사실' 등의 담화 표지가 대화 맥락과 화자의 태도에 미치는 화용적 기능을 체계적으로 분석했습니다.",
-    image: "assets/project-semantics.svg",
-    file: "assets/sample-semantics.pdf",
-    fileType: "pdf",
-    isSample: true
-  },
-  {
-    title: "대학 상권 분석 및 로컬 브랜딩 마케팅 전략",
-    category: "team",
-    date: "2026-09-28",
-    description: "경영학 전공 '마케팅원론' 팀 프로젝트로 춘천 대학가 일대의 유동인구와 소비 성향을 조사하고, 소상공인 공간을 활용한 청년 문화 팝업 스토어 브랜딩 전략을 기획했습니다.",
-    image: "assets/project-marketing.svg",
-    file: null, // 첨부파일이 없는 샘플: 깨진 버튼을 생성하지 않음
-    fileType: null,
-    isSample: true
-  },
-  {
-    title: "한국 근대 소설 코퍼스 기반 형태소 및 감성 어휘 분석",
-    category: "ai-data",
-    date: "2026-10-30",
-    description: "국어국문학과 데이터 분석의 융합 실습으로, Python과 KoNLPy 형태소 분석기를 활용해 1920~30년대 단편소설 속 감성 어휘의 출현 빈도와 변화 양상을 계량적으로 탐색했습니다.",
-    image: "assets/project-textmining.svg",
-    file: "assets/sample-textmining.pdf",
-    fileType: "pdf",
-    isSample: true
+  title: "인터랙티브 eBook 제작",
+  category: "ai-data",
+  date: "2026-11-16",
+  description: "PDF를 전자책으로 구현한 웹 프로젝트입니다. 3D 책장 넘김, 페이지 이동, 확대·축소, PDF 업로드, 다크 모드를 지원합니다.",
+  image: "",
+  file: "interactive_ebook_v2.html",
+  fileType: "file",
+  isSample: false
   }
 ];
 
