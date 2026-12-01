@@ -580,3 +580,14 @@ button {
   border: 0;
 }
 
+
+/* 기말과제 및 공통 음악 기능 */
+#final-project {scroll-margin-top: 6rem;}
+.final-hero{position:relative;overflow:hidden;border-radius:12px;background:#10243d;color:white;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.final-hero img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.final-intro{padding:2rem}.final-kicker{font-size:.75rem;letter-spacing:.12em;color:#a7c9f5;font-weight:700}.final-intro h2{font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.35;margin:1rem 0}.final-intro p{color:#e0e9f5;font-size:.95rem}.final-intro small{display:block;color:#b6c8df;margin-top:1rem;font-size:.75rem}
+.final-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:1.2rem 0}.final-kpis div{background:var(--bg-card);border:1px solid var(--border);border-radius:8px;padding:1rem;text-align:center}.final-kpis strong{display:block;color:#233e60;font-size:clamp(1.25rem,3vw,1.8rem)}.final-kpis span{font-size:.8rem;color:var(--text-muted)}
+.final-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.5rem 0 1rem}.final-tabs button,.music-dock button{background:var(--bg-card);border:1px solid var(--border);border-radius:6px;padding:.55rem .85rem}.final-tabs button[aria-pressed=true]{background:var(--primary);color:white;border-color:var(--primary)}
+.final-panel[hidden]{display:none!important}.final-panel iframe{display:block;width:100%;height:clamp(570px,86vw,980px);border:1px solid var(--border);border-radius:10px;background:#101c30;margin-bottom:.6rem}.final-panel a{font-size:.9rem}.final-note{font-size:.8rem;color:var(--text-muted);margin-top:1rem}
+.music-dock{position:fixed;bottom:14px;right:14px;z-index:30;display:flex;align-items:center;gap:.5rem;padding:.5rem .7rem;background:var(--bg-page);border:1px solid var(--border);border-radius:10px;box-shadow:0 3px 16px #3332;font-size:.78rem}.music-dock input{width:75px;accent-color:var(--primary)}.music-dock label{color:var(--text-muted)}.site-footer{padding-bottom:5rem}
+@media(max-width:650px){.header-inner{height:auto;min-height:4rem;flex-wrap:wrap;padding-top:.6rem;padding-bottom:.6rem;gap:.3rem}.site-nav{gap:.8rem;flex-wrap:wrap}.nav-link{font-size:.85rem}.final-hero{grid-template-columns:1fr}.final-hero img{min-height:0;aspect-ratio:16/9}.final-intro{padding:1.25rem}.final-kpis{gap:5px}.final-kpis div{padding:.6rem .2rem}.final-kpis span{font-size:.7rem}.final-panel iframe{height:650px}.music-dock{bottom:8px;right:8px}}
